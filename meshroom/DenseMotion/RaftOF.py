@@ -18,7 +18,7 @@ class RaftOFBlockSize(desc.Parallelization):
 
 
 class RaftOF(desc.Node):
-    category = "Dense Motion"
+    category = "Image/Optical Flow"
     documentation = """This node computes an optical flow from a monocular image sequence.
                     The deep model RAFT is used."""
     

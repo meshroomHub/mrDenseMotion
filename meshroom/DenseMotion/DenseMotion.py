@@ -17,7 +17,7 @@ class DenseMotionBlockSize(desc.Parallelization):
 
 
 class DenseMotion(desc.Node):
-    category = "Dense Motion"
+    category = "Image/Optical Flow"
     documentation = """This node computes an optical flow from a monocular image sequence.
                     The openCV implementation of the Farneback algorithm is used."""
     
